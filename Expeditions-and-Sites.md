@@ -41,7 +41,7 @@ The **Running the journey** step has the tools for each leg:
 
 - **Roll the Die of Fate**, with advantage or disadvantage, and its table for perilous legs.
 - **Call for Struggle as One** when the whole party faces the same danger. The window says it's **Part of a journey**. See [Camp, Journeys and Group Moves](Camp-Journeys-and-Group-Moves).
-- **Days pass on the road...** for days you gloss over: it spends the supplies each traveller eats (1 use a head a day; a mess kit feeds four). You can adjust each person before it's spent.
+- **Days pass on the road...** for days you gloss over: it spends the supplies each traveller eats (1 use a head a day; a mess kit feeds four). You can adjust each person before it's spent. A Ghost or Revenant needs no food, so their **Eats** box starts unticked with a line saying why; their followers still eat. Tick the box to count them anyway.
 
 Players run Make Camp themselves in its shared window.
 
@@ -54,6 +54,7 @@ The last step asks the questions for the homecoming, runs Return Triumphant inli
 Sites are the places the party explores: a barrow, a ruined tower, a cave. They live at the foot of the GM Toolkit's **Expeditions** tab.
 
 - **Create a site** walks through Book I's process for creating sites in nine steps, with a list on the left to jump between them.
+- You don't have to finish it in one go. **Save for now**, beside **Next** on every step, saves the site as it stands; its card's pencil reopens the walkthrough with your answers in place. Closing the window with unsaved answers asks first: **Save for now**, **Discard what I wrote** or **Keep writing**.
 - Each site card has its tables (click a d20 table to roll it), a **Running it** reference (light sources, tags and marching order), and edit and delete buttons.
 - **Mark visited** asks **Who went to (site)?** and writes the visit onto their timelines and Stonetop's, where the players can read it.
 
