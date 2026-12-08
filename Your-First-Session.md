@@ -30,7 +30,7 @@ Most updates open no window at all. When an update changes some of the journals 
 - **Automatic Token Rotation** is switched off in a brand-new world.
 - **Tinted folders.** The four top-level journal folders get their own colours so you can tell the trees apart: **Bestiary** (brick red), **Lore** (violet), **Places** (dusty blue) and **Reference** (ochre). The Bestiary actor folder uses the same red, and the treasure folders are gold. A folder you have tinted yourself is left alone.
 - **Hidden monsters.** The imported monster actors are owned by the GM only, so players never see them in their sidebar.
-- **Hotbar macros.** Your hotbar gets the system macros: **Welcome to Stonetop** (slot 1), **Run an Expedition** (2), **Write a Love Letter** (3), **Die of Fate** (4), **Browse Stonetop** (5), **Relationship Map** (6), **The Chronicle** (7) and **End of Session** (10). Each player's hotbar gets **Die of Fate** in slot 1 and **Relationship Map** in slot 2. Once a macro is placed you can move it anywhere and it stays there.
+- **Hotbar macros.** Your hotbar gets the system macros: **Welcome to Stonetop** (slot 1), **Run an Expedition** (2), **Die of Fate** (3), **Browse Stonetop** (4), **Relationship Map** (5), **The Chronicle** (6) and **End of Session** (10). (Love letters are written from the GM Toolkit's Prep tab; a world made before 1.9.0 keeps its **Write a Love Letter** macro wherever it already sits on your hotbar.) Each player's hotbar gets **Die of Fate** in slot 1 and **Relationship Map** in slot 2. Once a macro is placed you can move it anywhere and it stays there.
 
 ### The cards in chat
 
@@ -92,7 +92,7 @@ The **New to Foundry?** button opens a short primer for first-time GMs. In brief
 **Start Introductions** opens **Character Introductions**, which takes the table around in turn order, round by round.
 
 1. **Pick the order.** The first screen lists every character with a playbook. Use the up and down arrows beside a name to move it, or **Randomize** to shuffle. Then click **Begin Introductions**.
-2. **Go around.** The steps are **Introduce yourself**, **Possessions & contribution**, **Your place in Stonetop**, **Bonds & ties**, **Asking the others** and **Let spring burst forth**. The first three are one pass around the table. **Bonds & ties** and **Asking the others** loop: each turn a player picks one of their playbook's questions to answer (or ask), until everyone has passed or used all four.
+2. **Go around.** The steps are **Introduce yourself**, **Possessions & contribution**, **Your place in Stonetop**, **Bonds & ties**, **Asking the others** and **Let spring burst forth**. The first three are one pass around the table. **Bonds & ties** and **Asking the others** loop: each turn a player picks one of their playbook's questions to answer (or ask), until everyone has passed or used them all (four each in the book; see the GM's own questions below).
 3. **Each player's turn opens on their screen.** When the turn reaches a player, the window opens for them and they type their answer into it while everyone watches it appear. Players press **Done** to record an answer on the looping steps, or **Pass** to sit out the rest of a step (they are asked to confirm). The GM moves on with **Next**, which reads **Everyone's done, continue** once the step is finished.
 4. **Finish.** On the last step, each player adds their home to the steading's Places of Interest (players reach the steading from the **Stonetop** button on their character sheet). The GM clicks **Save to Chronicle**, which compiles every answer into a **Player Introductions** journal in a folder named **The Chronicle**, readable by the whole table.
 
@@ -100,6 +100,19 @@ The **New to Foundry?** button opens a short primer for first-time GMs. In brief
 > - If a player closed their window, click **Show players** in the GM's window header. It force-opens the introductions on every player's screen at the GM's current spot. It only works after you have begun.
 > - The GM's left rail lets you jump straight to any step.
 > - On the looping steps, a player who is waiting sees how many turns until they are up.
+
+### Your own questions
+
+The GM can change what the table is asked. Click **Edit questions** in the Character Introductions window's header, or **Edit the questions and prompts** on its first screen.
+
+The rail on the left lists who is asked: **Everyone**, then each playbook. An entry you have changed is marked **edited**. Each step carries its number from the playbook's printed Introductions; steps 5 and 7 there go around again with the questions from 4 and 6.
+
+- **Everyone:** reword **Introduce yourself** and **Possessions & contribution**, or **Add a prompt** of your own (up to eight). Each prompt you add is another turn around the table, before **Bonds & ties**, and everyone's answers go in the Chronicle under **The GM's questions**.
+- **A playbook:** reword **Your place in Stonetop**, and reword, remove (✕) or add **Bonds & ties** and **Asking the others** questions (up to eight per step).
+
+**Restore the book's prompt** and **Restore the book's questions** put them back as printed; clearing one of the three book prompts does the same. Click **Save questions** when you're done.
+
+Changes take effect at once, even mid-session, for everyone or for every character with that playbook. Answers already recorded keep their question: reword one and the Chronicle follows; remove one and its answers stay as written. A reworded book prompt is printed above its answer in the Chronicle. A homebrew playbook's own questions are edited in the Playbook Builder, on its Introductions panel.
 
 ## Let Spring Burst Forth
 
@@ -118,7 +131,7 @@ After this, make the **Seasons Change** move each season by clicking the season 
 
 > **Did you know?**
 > - Introductions, Let Spring Burst Forth and Run an Expedition all survive a browser refresh: if one was open when you reloaded, it reopens on the page it was on.
-> - The **The Chronicle** hotbar macro (slot 7) recompiles your recorded answers into the Chronicle journal and opens it. Re-running it keeps any edits you made inline.
+> - The **The Chronicle** hotbar macro (slot 6) recompiles your recorded answers into the Chronicle journal and opens it. Re-running it keeps any edits you made inline.
 
 ## See also
 - [Import Book Art](Import-Book-Art)
